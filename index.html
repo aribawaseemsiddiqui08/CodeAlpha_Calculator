@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator — CodeAlpha</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="wrapper">
+  <span class="brand">Calculator &nbsp;·&nbsp; with Frontend </span>
+
+  <div class="calculator" role="application" aria-label="Calculator">
+    <div class="display">
+      <div id="expression" aria-live="polite"></div>
+      <div id="result" aria-live="assertive">0</div>
+    </div>
+
+    <div class="buttons">
+      <!-- Row 1 -->
+      <button class="btn-clear"   onclick="clearAll()">AC</button>
+      <button class="btn-default" onclick="toggleSign()">+/−</button>
+      <button class="btn-default" onclick="percent()">%</button>
+      <button class="btn-op"      onclick="appendOp('÷')">÷</button>
+
+      <!-- Row 2 -->
+      <button class="btn-default" onclick="appendNum('7')">7</button>
+      <button class="btn-default" onclick="appendNum('8')">8</button>
+      <button class="btn-default" onclick="appendNum('9')">9</button>
+      <button class="btn-op"      onclick="appendOp('×')">×</button>
+
+      <!-- Row 3 -->
+      <button class="btn-default" onclick="appendNum('4')">4</button>
+      <button class="btn-default" onclick="appendNum('5')">5</button>
+      <button class="btn-default" onclick="appendNum('6')">6</button>
+      <button class="btn-op"      onclick="appendOp('−')">−</button>
+
+      <!-- Row 4 -->
+      <button class="btn-default" onclick="appendNum('1')">1</button>
+      <button class="btn-default" onclick="appendNum('2')">2</button>
+      <button class="btn-default" onclick="appendNum('3')">3</button>
+      <button class="btn-op"      onclick="appendOp('+')">+</button>
+
+      <!-- Row 5 -->
+      <button class="btn-default" onclick="appendNum('0')">0</button>
+      <button class="btn-default" onclick="appendDot()">.</button>
+      <button class="btn-back"    onclick="backspace()">⌫</button>
+      <button class="btn-eq"      onclick="calculate()">=</button>
+    </div>
+  </div>
+
+  <p class="hint">keyboard supported &nbsp;·&nbsp; +  −  ×  ÷  Enter  Backspace</p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
